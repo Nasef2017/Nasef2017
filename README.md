@@ -1,6 +1,6 @@
 # Mohamed Aly Nasef (M.Sc.)
 
-**PhD Candidate · Marine and Coastal Engineer · Open-Source Scientific Software Developer**
+**PhD Student · Marine and Coastal Engineer · Open-Source Scientific Software Developer**
 
 Coastal Remote Sensing · Satellite-Derived Bathymetry (SDB) · Geospatial AI
 
@@ -26,7 +26,7 @@ I work at the intersection of coastal engineering, satellite remote sensing, spa
 ## Selected research
 
 - Nasef, M. A.; Poursanidis, D.; Alevizos, E.; Soliman, A. (2026). *Multi-Temporal Sentinel-2/ICESat-2 Bathymetry Using Post-Inversion Aggregation and Spatial Residual Correction.* **Remote Sensing, 18(23), 4182.** [DOI](https://doi.org/10.3390/rs18234182)
-- Poursanidis, Nasef & Alevizos (2026). *Democratizing Bathymetry from Space: The QGIS Bathymetrix-AI Toolbox.* **Environmental Modelling & Software — accepted (2026).** Publication link to be added when verified.
+- Poursanidis, Nasef & Alevizos (2026). *Democratizing Bathymetry from Space: The QGIS Bathymetrix-AI Toolbox.* **Environmental Modelling & Software — Under Review.**
 - Nasef et al. (2024). *Best Practices in ML for Near-Shore Bathymetry Modeling.* **Benha Journal of Applied Sciences, 9(5), 49–56.** [DOI](https://doi.org/10.21608/bjas.2024.285895.1420)
 
 ## Open-source software
@@ -55,7 +55,8 @@ I welcome research collaboration on satellite-derived bathymetry, uncertainty-aw
 - [LinkedIn](https://www.linkedin.com/in/mohamed-nasef-m-sc-b12805113/)
 - [ORCID](https://orcid.org/0009-0004-0787-7494)
 - [GitHub](https://github.com/Nasef2017)
-- [Academic email — Alexandria University](mailto:Nasefm.aly@alexu.edu.eg)
+- [Current academic email — AASTMT](mailto:M.Nasef8103@student.aast.edu)
+- [Former academic email — Alexandria University](mailto:Nasefm.aly@alexu.edu.eg)
 - [Personal email](mailto:Eng.m.nasef2017@gmail.com)
 
 ---
