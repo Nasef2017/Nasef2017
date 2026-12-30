@@ -54,7 +54,7 @@ I welcome research collaboration on satellite-derived bathymetry, uncertainty-aw
 
 ## Get in touch
 
-- [LinkedIn](https://www.linkedin.com/in/mohamed-nasef-m-sc-b12805113/)
+- [LinkedIn](https://www.linkedin.com/in/mohamed-aly-nasef-m-sc-b12805113/)
 - [ORCID](https://orcid.org/0009-0004-0787-7494)
 - [GitHub](https://github.com/Nasef2017)
 - [Current academic email — AASTMT](mailto:M.Nasef8103@student.aast.edu)
