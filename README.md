@@ -38,11 +38,13 @@ I work at the intersection of coastal engineering, satellite remote sensing, spa
 | [coastERA-Toolkit](https://github.com/Nasef2017/coastERA-Toolkit) | ERA5 data processing for coastal engineering |
 | [CoastDepth](https://github.com/Nasef2017/CoastDepth) | Coastal bathymetry research |
 
+[Watch the latest Bathymetrix-AI Studio demonstration](https://www.linkedin.com/posts/mohamed-aly-nasef-m-sc-b12805113_bathymetrixai-qgis-satellitederivedbathymetry-ugcPost-7537246207925108736-ObUR/)
+
 ## Professional background
 
 **Marine Technical Office Engineer — Hill International**
 
-My engineering experience connects geospatial research with marine infrastructure, surveying and practical coastal applications.
+Project Management Consultancy (PMC) for marine infrastructure, focusing on technical review, engineering coordination and project management support.
 
 ## Research collaboration
 
