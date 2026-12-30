@@ -4,6 +4,8 @@
 
 Coastal Remote Sensing · Satellite-Derived Bathymetry (SDB) · Geospatial AI
 
+**[Academic portfolio & digital contact card](https://nasef2017.github.io/)**
+
 I work at the intersection of coastal engineering, satellite remote sensing, spatial statistics and machine learning. My research develops uncertainty-aware methods for shallow-water bathymetry, coastal morphological change and coastal monitoring.
 
 **Physical understanding + Remote sensing + Spatial statistics + Machine learning**
